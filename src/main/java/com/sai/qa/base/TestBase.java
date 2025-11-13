@@ -6,11 +6,9 @@ import java.io.IOException;
 import java.sql.Driver;
 import java.time.Duration;
 import java.util.Properties;
-
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
-
 import com.sai.qa.util.TestUtil;
 
 public class TestBase {
@@ -48,10 +46,6 @@ public class TestBase {
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(TestUtil.implicit_wait));
 		driver.manage().deleteAllCookies();
 		driver.get(prop.getProperty("url"));
-		
-		
 	}
 
-
-	
 }
